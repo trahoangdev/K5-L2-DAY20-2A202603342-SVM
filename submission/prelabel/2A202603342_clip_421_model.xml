@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>clip_421</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="traffic_sign" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" z_order="0" xtl="462.69" ytl="332.90" xbr="608.34" ybr="373.45">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" z_order="0" xtl="462.83" ytl="332.89" xbr="608.42" ybr="373.45">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" z_order="0" xtl="462.88" ytl="332.86" xbr="608.52" ybr="373.50">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" z_order="0" xtl="462.98" ytl="332.87" xbr="608.63" ybr="373.52">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.12" ytl="332.87" xbr="608.71" ybr="373.52">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.18" ytl="332.86" xbr="608.72" ybr="373.56">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.26" ytl="332.92" xbr="608.75" ybr="373.51">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.37" ytl="332.92" xbr="608.78" ybr="373.46">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.38" ytl="332.63" xbr="609.31" ybr="372.82">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.64" ytl="332.84" xbr="608.84" ybr="373.41">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" z_order="0" xtl="463.81" ytl="332.85" xbr="608.83" ybr="373.35">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="11" outside="1" occluded="0" keyframe="1" z_order="0" xtl="463.81" ytl="332.85" xbr="608.83" ybr="373.35">
+      <attribute name="group">other</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_sign" source="manual">
+    <box frame="5" outside="0" occluded="0" keyframe="1" z_order="0" xtl="28.27" ytl="282.06" xbr="124.03" ybr="357.79">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" z_order="0" xtl="28.27" ytl="282.06" xbr="124.03" ybr="357.79">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.72" ytl="332.48" xbr="609.41" ybr="372.66">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.77" ytl="332.41" xbr="609.43" ybr="372.67">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.79" ytl="332.40" xbr="609.44" ybr="372.63">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.85" ytl="332.42" xbr="609.49" ybr="372.62">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.89" ytl="332.35" xbr="609.47" ybr="372.61">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.98" ytl="332.35" xbr="609.48" ybr="372.58">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.03" ytl="332.40" xbr="609.50" ybr="372.57">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="20" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.03" ytl="332.47" xbr="609.47" ybr="372.53">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="21" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.13" ytl="332.37" xbr="609.48" ybr="372.59">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="22" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.20" ytl="332.23" xbr="609.47" ybr="372.57">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="23" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.24" ytl="332.13" xbr="609.44" ybr="372.58">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="24" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.23" ytl="332.09" xbr="609.47" ybr="372.59">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="25" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.28" ytl="332.07" xbr="609.56" ybr="372.58">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="26" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.32" ytl="332.00" xbr="609.64" ybr="372.54">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="27" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.34" ytl="332.05" xbr="609.67" ybr="372.53">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="28" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.27" ytl="331.99" xbr="609.79" ybr="372.55">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="29" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.35" ytl="331.94" xbr="609.87" ybr="372.45">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="30" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.33" ytl="331.82" xbr="609.86" ybr="372.42">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="31" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.43" ytl="331.79" xbr="609.85" ybr="372.35">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.52" ytl="331.82" xbr="609.86" ybr="372.28">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="33" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.61" ytl="331.86" xbr="609.98" ybr="372.26">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="34" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.71" ytl="331.94" xbr="610.06" ybr="372.24">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="35" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.72" ytl="331.86" xbr="610.19" ybr="372.24">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="36" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.70" ytl="331.82" xbr="610.21" ybr="372.18">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="37" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.77" ytl="331.70" xbr="610.14" ybr="372.37">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="38" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.70" ytl="331.63" xbr="610.10" ybr="373.03">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="39" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.72" ytl="331.46" xbr="609.83" ybr="374.68">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="40" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.03" ytl="331.57" xbr="610.13" ybr="377.78">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="41" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.82" ytl="331.33" xbr="610.04" ybr="381.96">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="42" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.70" ytl="330.93" xbr="610.21" ybr="386.13">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="43" outside="0" occluded="0" keyframe="1" z_order="0" xtl="467.12" ytl="331.04" xbr="610.64" ybr="393.31">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="44" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.89" ytl="330.96" xbr="610.49" ybr="396.98">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="45" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.62" ytl="330.77" xbr="610.43" ybr="398.12">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="46" outside="0" occluded="0" keyframe="1" z_order="0" xtl="466.20" ytl="330.84" xbr="610.43" ybr="399.04">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="47" outside="0" occluded="0" keyframe="1" z_order="0" xtl="465.73" ytl="330.32" xbr="610.53" ybr="398.66">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="48" outside="0" occluded="0" keyframe="1" z_order="0" xtl="465.67" ytl="329.85" xbr="610.55" ybr="397.80">
+      <attribute name="group">other</attribute>
+    </box>
+    <box frame="49" outside="0" occluded="0" keyframe="1" z_order="0" xtl="465.58" ytl="329.34" xbr="610.79" ybr="397.06">
+      <attribute name="group">other</attribute>
+    </box>
+  </track>
+</annotations>
